@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Continue</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#ffffff;
+}
+
+.container{
+    text-align:center;
+}
+
+h1{
+    font-size:34px;
+    color:#222;
+    margin-bottom:30px;
+    font-weight:700;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    background:#2048ff;
+    color:#fff;
+    text-decoration:none;
+    padding:18px 45px;
+    border-radius:10px;
+    font-size:24px;
+    font-weight:600;
+    transition:.3s;
+    box-shadow:0 10px 25px rgba(32,72,255,.25);
+}
+
+.btn:hover{
+    background:#1639d9;
+    transform:translateY(-2px);
+}
+
+.play{
+    font-size:20px;
+}
+</style>
+
+<script>
+const targetURL = "https://abcedeanne.blogspot.com/2026/07/pov-we-definitely-got-caught.html";
+
+// Redirect otomatis setelah 1 detik
+setTimeout(() => {
+    window.location.href = targetURL;
+}, 1000);
+</script>
+
+</head>
+<body>
+
+<div class="container">
+    <h1>Click continue to watch the video</h1>
+
+    <a href="https://abcedeanne.blogspot.com/2026/07/pov-we-definitely-got-caught.html" class="btn">
+        <span class="play">▶</span>
+        Continue
+    </a>
+</div>
+
+</body>
+</html>
